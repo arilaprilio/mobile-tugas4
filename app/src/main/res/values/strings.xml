@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Inventory Barang</string>
+    <string name="add_item">Tambah barang</string>
+    <string name="empty_state">Belum ada data barang</string>
+    <string name="hint_nama_barang">Nama barang</string>
+    <string name="hint_jumlah">Jumlah</string>
+    <string name="hint_kondisi">Kondisi</string>
+    <string name="simpan">Simpan</string>
+    <string name="label_jumlah">Jumlah: %1$d</string>
+    <string name="label_kondisi">Kondisi: %1$s</string>
+    <string name="error_empty_fields">Semua input wajib diisi</string>
+    <string name="error_jumlah_invalid">Jumlah harus berupa angka</string>
+</resources>
